@@ -34,7 +34,7 @@ export default function Home() {
         linesColor="#ffffff"
         gridScale={0.1}
         scanColor="#157415"
-        scanOpacity={0.4}
+        scanOpacity={0.0}
         enablePost
         bloomIntensity={0.6}
         chromaticAberration={0.000}
